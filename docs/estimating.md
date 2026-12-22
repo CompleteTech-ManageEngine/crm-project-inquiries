@@ -6,7 +6,7 @@ Start with one task that takes too much time or too often falls between teams. T
 
 ## Choose the right questions
 
-For a **new or existing CRM**, start with the [one-page project brief](https://github.com/CompleteTech-LLC/crm-project-inquiries/raw/refs/heads/main/docs/CRM-project-brief.docx). Include any required brand standards, screens, data imports, integrations and approval steps. If you prefer to write your own summary, the six questions below cover the essentials.
+For a **new or existing CRM**, start with the [one-page project brief](https://github.com/CompleteTech-ManageEngine/crm-project-inquiries/raw/refs/heads/main/docs/CRM-project-brief.docx). Include any required brand standards, screens, data imports, integrations and approval steps. If you prefer to write your own summary, the six questions below cover the essentials.
 
 1. What happens today, and where does someone have to re-enter data or chase a reply?
 2. What must work at launch? What can wait?
@@ -15,7 +15,7 @@ For a **new or existing CRM**, start with the [one-page project brief](https://g
 5. Give one example of a successful handoff and one exception. Who can sign off on the result?
 6. What deadline, budget range and support expectations should guide the first release?
 
-For a **Zoho eligibility or claims project**, start with the [specialized questionnaire](https://github.com/CompleteTech-LLC/crm-project-inquiries/raw/refs/heads/main/docs/Zoho-integration-questionnaire.docx). Use the cover and estimate request for the first conversation. For a detailed quote, complete sections 1–2 and 11–13, then add sections 3–7 for eligibility, 8–10 for claims, or both sets.
+For a **Zoho eligibility or claims project**, start with the [specialized questionnaire](https://github.com/CompleteTech-ManageEngine/crm-project-inquiries/raw/refs/heads/main/docs/Zoho-integration-questionnaire.docx). Use the cover and estimate request for the first conversation. For a detailed quote, complete sections 1–2 and 11–13, then add sections 3–7 for eligibility, 8–10 for claims, or both sets.
 
 Email [Tim Gregg](mailto:Timothy.Gregg@complete.tech?subject=Private%20CRM%20project%20brief) to agree on a private way to share your answers. Use totals and invented examples. Keep completed files, identifiers, credentials and personal records off GitHub.
 

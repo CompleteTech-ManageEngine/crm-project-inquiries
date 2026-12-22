@@ -8,7 +8,7 @@ body:
       value: |
         **Anyone can see your GitHub username, title, selections and replies.** Keep the default title. Use only the choices below. Leave out names, contact details, patient or customer data, budgets, files, credentials and business details.
 
-        To request a quote privately, [contact CompleteTech directly](https://github.com/CompleteTech-LLC/crm-project-inquiries#request-an-estimate). No public issue is needed.
+        To request a quote privately, [contact CompleteTech directly](https://github.com/CompleteTech-ManageEngine/crm-project-inquiries#request-an-estimate). No public issue is needed.
   - type: dropdown
     id: work
     attributes:

@@ -8,7 +8,7 @@ CompleteTech started with a fresh installation of **Mautic**. We designed the co
 
 ## Inside the CRM
 
-[Download the product tour (PDF)](https://github.com/CompleteTech-LLC/crm-project-inquiries/raw/refs/heads/main/docs/Pick-Your-AI-CRM.pdf) to follow one workstation offer through the system. The staff screens come from a local demonstration of the CRM with fictional contacts, offers and activity.
+[Download the product tour (PDF)](https://github.com/CompleteTech-ManageEngine/crm-project-inquiries/raw/refs/heads/main/docs/Pick-Your-AI-CRM.pdf) to follow one workstation offer through the system. The staff screens come from a local demonstration of the CRM with fictional contacts, offers and activity.
 
 - **Pages 2-4** show how visitors choose a form and what each team asks for.
 - **Pages 5-8** show the supplier’s answers, the reviewer’s notes and the missing step that holds up a reply.
