@@ -1,0 +1,43 @@
+name: Start a public CRM inquiry
+description: Choose a topic for a public reply. Use the private estimate option for project details.
+title: "CRM project inquiry"
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Anyone can see your GitHub username, title, selections and replies.** Keep the default title. Use only the choices below. Leave out names, contact details, patient or customer data, budgets, files, credentials and business details.
+
+        To request a quote privately, [contact CompleteTech directly](https://github.com/CompleteTech-LLC/crm-project-inquiries#request-an-estimate). No public issue is needed.
+  - type: dropdown
+    id: work
+    attributes:
+      label: What do you want to explore?
+      options:
+        - A new branded CRM
+        - Improving an existing CRM
+        - Migrating or integrating data
+        - Zoho and eligibility checks
+        - Claims and clearinghouse integration
+        - Several of these
+        - Help choosing an approach
+    validations:
+      required: true
+  - type: dropdown
+    id: next-step
+    attributes:
+      label: Which next step would help?
+      options:
+        - Point me to the right questionnaire
+        - Explain how to scope the first release
+        - Explain how to request a private estimate
+        - Show me an example workflow
+    validations:
+      required: true
+  - type: checkboxes
+    id: public-inquiry
+    attributes:
+      label: Public visibility
+      options:
+        - label: I understand this request is public and have included no private details or attachments.
+          required: true

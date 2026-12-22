@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Arrange a private estimate
+    url: https://github.com/CompleteTech-LLC/crm-project-inquiries#request-an-estimate
+    about: Download a brief and contact CompleteTech directly to share project details.
+  - name: Explore the Pick Your AI example
+    url: https://github.com/CompleteTech-LLC/crm-project-inquiries/blob/main/docs/pick-your-ai.md
+    about: See how a branded CRM handles different inquiries and repeat submissions.

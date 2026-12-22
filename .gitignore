@@ -1,0 +1,14 @@
+# Completed intake documents belong outside this public repository.
+*.docx
+*.pdf
+!docs/CRM-project-brief.docx
+!docs/Zoho-integration-questionnaire.docx
+!docs/Pick-Your-AI-CRM.pdf
+*.xlsx
+*.csv
+*.zip
+*.eml
+*.odt
+.~lock.*
+~$*
+.env*
