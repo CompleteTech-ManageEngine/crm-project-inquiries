@@ -1,6 +1,6 @@
 ![CompleteTech LLC — CRM design and integration](assets/complete-tech.png)
 
-**[Request an estimate](#request-an-estimate)** · [Explore the Pick Your AI build](docs/pick-your-ai.md) · [View the two-page case study](docs/Pick-Your-AI-CRM.pdf)
+**[Request an estimate](#request-an-estimate)** · [Explore the Pick Your AI build](docs/pick-your-ai.md) · [View the 12-page product tour](docs/Pick-Your-AI-CRM.pdf)
 
 What happens after someone submits a form, a patient schedules a visit or a claim comes back rejected? CompleteTech designs the steps that follow, from choosing the right record to assigning the person who needs to act.
 
@@ -26,4 +26,4 @@ For this **greenfield CRM implementation**, CompleteTech built five outreach wor
 
 [![Illustrated handoff for a fictional hardware inquiry, from a new listing to a team member checking specifications, pricing and loan dates](assets/hardware-workflow.png)](docs/pick-your-ai.md)
 
-[See the live form screenshots and the routing rules](docs/pick-your-ai.md) · [Download the case study PDF](https://github.com/CompleteTech-LLC/crm-project-inquiries/raw/refs/heads/main/docs/Pick-Your-AI-CRM.pdf)
+[Download the 12-page product tour (PDF)](https://github.com/CompleteTech-LLC/crm-project-inquiries/raw/refs/heads/main/docs/Pick-Your-AI-CRM.pdf) to follow a fictional workstation offer from the supplier’s form to the team’s notes, outreach checks and reply. You can also [explore the public forms and routing rules](docs/pick-your-ai.md).

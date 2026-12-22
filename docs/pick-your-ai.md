@@ -1,10 +1,19 @@
-[CompleteTech project inquiries](../README.md) · [View the two-page case study](Pick-Your-AI-CRM.pdf)
+[CompleteTech project inquiries](../README.md) · [View the 12-page product tour](Pick-Your-AI-CRM.pdf)
 
 # Pick Your AI’s outreach CRM
 
 [Pick Your AI](https://pickyour.ai/) helps people assemble an AI stack. Ahead of CES 2027, its team needed a way to handle very different conversations. A manufacturer might offer a workstation for testing. A reporter might need an interview before a deadline. A funder might have an application window.
 
 CompleteTech started with a fresh installation of **Mautic**. We designed the contact fields, stages and ownership rules around those conversations. We also built custom extensions and a theme that carries Pick Your AI’s logo, typography and colors from the first form through staff sign-in and follow-up emails.
+
+## Inside the CRM
+
+[Download the product tour (PDF)](https://github.com/CompleteTech-LLC/crm-project-inquiries/raw/refs/heads/main/docs/Pick-Your-AI-CRM.pdf) to follow one workstation offer through the system. The staff screens come from a local demonstration of the CRM with fictional contacts, offers and activity.
+
+- **Pages 2-4** show how visitors choose a form and what each team asks for.
+- **Pages 5-8** show the supplier’s answers, the reviewer’s notes and the missing step that holds up a reply.
+- **Pages 9-11** show how the CRM scores engagement, reminds the owner and formats the team alert and personal reply.
+- **Page 12** links to the one-page brief for your own project.
 
 ## Two visitors, different questions
 
